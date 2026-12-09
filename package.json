@@ -1,0 +1,24 @@
+{
+  "name": "motionface-bw-collage",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Remotion recreation of a black-and-white collage narrative motion clip",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts BwCollage out/bw-collage.mp4",
+    "preview": "remotion still src/index.ts BwCollage out/frame.png",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.409",
+    "@remotion/google-fonts": "4.0.409",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.409"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "typescript": "^5.9.3"
+  }
+}
